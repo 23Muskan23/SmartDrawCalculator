@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/popup_bg"
+    android:padding="10dp">
+
+    <!-- COLORS -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <View android:id="@+id/cRed" android:layout_width="30dp" android:layout_height="30dp" android:background="#FF0000"/>
+        <View android:id="@+id/cGreen" android:layout_width="30dp" android:layout_height="30dp" android:background="#00FF00" android:layout_marginStart="6dp"/>
+        <View android:id="@+id/cBlue" android:layout_width="30dp" android:layout_height="30dp" android:background="#0000FF" android:layout_marginStart="6dp"/>
+        <View android:id="@+id/cYellow" android:layout_width="30dp" android:layout_height="30dp" android:background="#FFFF00" android:layout_marginStart="6dp"/>
+        <View android:id="@+id/cWhite" android:layout_width="30dp" android:layout_height="30dp" android:background="#FFFFFF" android:layout_marginStart="6dp"/>
+    </LinearLayout>
+
+    <!-- SIZE -->
+    <SeekBar
+        android:id="@+id/sizeSeek"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:max="50"
+        android:progress="8"/>
+</LinearLayout>

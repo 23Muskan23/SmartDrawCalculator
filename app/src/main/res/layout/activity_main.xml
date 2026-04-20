@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_calculator"
+    android:padding="8dp">
+
+    <Button
+        android:id="@+id/btnHistory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🖼 History"/>
+
+
+    <!-- Footer -->
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:gravity="center"
+        android:text="Developed by Muskan"
+        android:textColor="#EF0808"
+        android:padding="6dp"/>
+
+    <!-- Display -->
+
+    <!-- Divider -->
+
+    <TextView
+        android:id="@+id/tvDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="120dp"
+        android:layout_alignTop="@+id/textView"
+        android:layout_marginTop="-537dp"
+        android:gravity="bottom|end"
+        android:padding="20dp"
+        android:text="0"
+        android:textColor="@color/text_white"
+        android:textSize="48sp" />
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:layout_below="@id/tvDisplay"
+        android:background="@color/text_grey"/>
+
+    <!-- Buttons -->
+    <GridLayout
+        android:id="@+id/calculatorGrid"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/textView"
+        android:layout_below="@id/divider"
+        android:layout_marginTop="14dp"
+        android:layout_marginBottom="1dp"
+        android:columnCount="4">
+
+        <Button
+            style="@style/CalcButton.Num"
+            android:text="7" />
+
+        <Button
+            style="@style/CalcButton.Num"
+            android:text="8" />
+
+        <Button
+            style="@style/CalcButton.Num"
+            android:text="9" />
+
+        <Button
+            style="@style/CalcButton.Op"
+            android:text="C" />
+
+        <Button
+            style="@style/CalcButton.Num"
+            android:text="4" />
+
+        <Button
+            style="@style/CalcButton.Num"
+            android:text="5" />
+
+        <Button
+            style="@style/CalcButton.Num"
+            android:text="6" />
+
+        <Button
+            style="@style/CalcButton.Op"
+            android:text="÷" />
+
+        <Button
+            style="@style/CalcButton.Num"
+            android:text="1" />
+
+        <Button
+            style="@style/CalcButton.Num"
+            android:text="2" />
+
+        <Button
+            style="@style/CalcButton.Num"
+            android:text="3" />
+
+        <Button
+            style="@style/CalcButton.Op"
+            android:text="×" />
+
+        <Button
+            style="@style/CalcButton.Num"
+            android:text="0" />
+
+        <Button
+            style="@style/CalcButton.Num"
+            android:text="." />
+
+        <Button
+            style="@style/CalcButton.Op"
+            android:text="+" />
+
+        <Button
+            style="@style/CalcButton.Op"
+            android:text="-" />
+
+        <Button
+            android:id="@+id/btnDraw"
+            style="@style/CalcButton.Op"
+            android:text="✍" />
+
+        <Button
+            android:id="@+id/btnDelete"
+            style="@style/CalcButton.Op"
+            android:text="⌫" />
+
+        <Button
+            android:id="@+id/btnEquals"
+            style="@style/CalcButton.Op"
+            android:layout_columnSpan="2"
+            android:backgroundTint="@color/btn_equals"
+            android:text="=" />
+
+    </GridLayout>
+
+</RelativeLayout>
